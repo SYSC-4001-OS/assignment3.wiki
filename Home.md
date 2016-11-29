@@ -6,3 +6,12 @@ We don't know, we don't have money, maybe you do - can we have some?
 
 ### If you don't have money what will you put in the ATM?
 Student debt.
+
+### When will it be done?
+No idea, probably never, we have to hand it in at some point though.
+
+### Who is making this?
+Please read our "about the devs" page.
+
+### Where will the ATM be?
+Don't worry about that, give us the money, we promise we'll store it safely.
