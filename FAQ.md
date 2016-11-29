@@ -11,7 +11,7 @@ Student debt.
 No idea, probably never, we have to hand it in at some point though.
 
 ### Who is making this?
-Please read our "about the devs" page.
+Please read our [about the devs](https://github.com/SYSC-4001-OS/assignment3/wiki/About-the-Devs) page.
 
 ### Where will the ATM be?
 Don't worry about that, give us the money, we promise we'll store it safely.
