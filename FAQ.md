@@ -17,4 +17,4 @@ Please read our [about the devs](https://github.com/SYSC-4001-OS/assignment3/wik
 Don't worry about that, give us the money, we promise we'll store it safely.
 
 ### How do we implement this concept?
-![Artistic interpretation of what we do 18 hours a day](http://imgs.xkcd.com/comics/abstraction.png)
+![Artistic interpretation of what we do 18 hours a day](http://imgs.xkcd.com/comics/good_code.png)
